@@ -1,16 +1,16 @@
 {
-  "best_model": "nvidia/riva-translate-4b-instruct-v2",
+  "best_model": "nvidia/ising-calibration-1.5-31b",
   "provider": "nvidia",
-  "score": 64,
+  "score": 63,
   "intelligence": null,
-  "uptime": 98.5,
-  "avg_response_time_ms": 12532.459595959595,
-  "best_response_time_ms": 342,
-  "avg_time_to_first_token_ms": 12206.3,
-  "avg_throughput_tps": 21.6,
-  "total_runs": 402,
-  "success_count": 396,
-  "wins": 17,
-  "last_seen": "2026-11-28T10:00:03Z",
-  "generated_at": "2026-11-28T10:05:42Z"
+  "uptime": 95.3,
+  "avg_response_time_ms": 16210.317708333334,
+  "best_response_time_ms": 950,
+  "avg_time_to_first_token_ms": 12949.6,
+  "avg_throughput_tps": 27.0,
+  "total_runs": 403,
+  "success_count": 384,
+  "wins": 3,
+  "last_seen": "2026-11-28T18:10:12Z",
+  "generated_at": "2026-11-28T18:18:39Z"
 }
