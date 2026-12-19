@@ -1,1 +1,1 @@
-nvidia/ising-calibration-1.5-31b
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning

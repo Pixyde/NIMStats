@@ -1,16 +1,16 @@
 {
-  "best_model": "nvidia/ising-calibration-1.5-31b",
+  "best_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
   "provider": "nvidia",
-  "score": 64,
+  "score": 58,
   "intelligence": null,
-  "uptime": 95.1,
-  "avg_response_time_ms": 15215.453271028038,
-  "best_response_time_ms": 882,
-  "avg_time_to_first_token_ms": 12056.0,
-  "avg_throughput_tps": 27.2,
-  "total_runs": 450,
-  "success_count": 428,
-  "wins": 11,
-  "last_seen": "2026-12-19T13:56:57Z",
-  "generated_at": "2026-12-19T14:03:32Z"
+  "uptime": 76.0,
+  "avg_response_time_ms": 12449.696526508227,
+  "best_response_time_ms": 2953,
+  "avg_time_to_first_token_ms": 1531.9,
+  "avg_throughput_tps": 70.4,
+  "total_runs": 720,
+  "success_count": 547,
+  "wins": 17,
+  "last_seen": "2026-12-19T18:13:00Z",
+  "generated_at": "2026-12-19T18:22:08Z"
 }
