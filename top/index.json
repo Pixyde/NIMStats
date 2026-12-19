@@ -1,16 +1,16 @@
 {
   "best_model": "nvidia/ising-calibration-1.5-31b",
   "provider": "nvidia",
-  "score": 64,
+  "score": 63,
   "intelligence": null,
   "uptime": 95.1,
-  "avg_response_time_ms": 15157.539906103286,
+  "avg_response_time_ms": 15232.854800936768,
   "best_response_time_ms": 882,
-  "avg_time_to_first_token_ms": 12000.8,
-  "avg_throughput_tps": 27.3,
-  "total_runs": 448,
-  "success_count": 426,
+  "avg_time_to_first_token_ms": 12074.8,
+  "avg_throughput_tps": 27.2,
+  "total_runs": 449,
+  "success_count": 427,
   "wins": 11,
-  "last_seen": "2026-12-19T01:05:17Z",
-  "generated_at": "2026-12-19T01:12:09Z"
+  "last_seen": "2026-12-19T07:37:56Z",
+  "generated_at": "2026-12-19T07:45:08Z"
 }
